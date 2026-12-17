@@ -29,6 +29,7 @@ A curated list of resources for learning **Finnish (suomi)**.
 - [DuoCards](https://duocards.com/en/) - Spaced-repitition flashcards
 - [Suomipassi](https://suomipassi.utu.fi/)
 - [WordDive](https://www.worddive.com/app/landing)
+- [Suomeks](https://suomeks.com/) - Spoken Finnish with the written form under every line.
 
 [⬆ Back to top](#top)
 
